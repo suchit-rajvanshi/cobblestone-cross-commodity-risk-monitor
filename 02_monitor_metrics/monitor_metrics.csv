@@ -1,0 +1,9 @@
+metric,latest_value,signal,market_link,why_it_matters
+EU storage fill,38.2%,Tight,Gas,Physical cushion is thin for late May; lower buffer makes LNG/pipe disruption price faster into TTF.
+Storage gap vs seasonal norm,-13.8 pp,Tight,Gas,The gap tells me whether the market is restocking from comfort or from deficit.
+Required injection pace to 90%,0.326 pp/day,Watch,Gas,Converts the winter target into a daily hurdle; useful for judging whether injections are catching up.
+TTF front-month,€47.08/MWh,Bullish,Gas/Power,Fuel cost input for CCGT units; a higher TTF directly lifts clean gas generation cost.
+EUA price,€78.23/t,Supportive,Carbon/Power,"Carbon cost keeps fossil marginal generation expensive, especially for gas/coal-heavy markets."
+Clean gas cost proxy,€125.8/MWh,Bullish,Power,Translates gas and carbon into the power stack; the main bridge from cross-commodity data to power curve risk.
+Winter power premium,>20% vs 2027 benchmark,Bullish winter risk,Power,Backwardation signals market concern around near-winter adequacy rather than a broad long-term repricing.
+LNG / flow risk score,0.76 / 0.65,Watch,Gas,Simple composite risk flag; I would replace this with ENTSOG/GIE live flow deltas in production.

@@ -1,0 +1,9 @@
+metric,latest_value,raw_value,signal,market_link,why_it_matters
+EU storage fill,38.2%,38.2,Tight,Gas,Physical cushion for winter; lower storage raises sensitivity to supply shocks.
+Storage gap vs norm,-13.8 pp,-13.8,Tight,Gas,Seasonal context: fill level is only meaningful against the time of year.
+Required injection pace to 90%,0.326 pp/day,0.32578616352201256,Watch,Gas,Daily hurdle needed to hit the winter storage target.
+TTF front-month,EUR 47.08/MWh,47.08,Bullish fuel input,Gas/Power,Main fuel input for gas-fired marginal generation.
+EUA price,EUR 78.23/t,78.23,Supportive cost input,Carbon/Power,Carbon cost adds to the marginal cost of fossil generation.
+Clean gas cost proxy,EUR 125.8/MWh,125.76,Power curve support,Power,Direct bridge from gas + carbon to power stack economics.
+LNG disruption risk score,0.76,0.76,Watch,Gas,Proxy for flexible supply risk; production version should use LNG sendout and flow deltas.
+Pipeline flow risk score,0.65,0.65,Watch,Gas,Captures physical route risk that can transmit quickly into TTF.

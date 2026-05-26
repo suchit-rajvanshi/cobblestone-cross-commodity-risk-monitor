@@ -1,0 +1,6 @@
+scenario,ttf,eua,fuel_cost,carbon_cost,clean_gas_cost
+Relief case,38.0,70.0,76.0,28.28,104.28
+Current snapshot,47.08,78.23,94.16,31.604920000000003,125.76492
+Gas stress,60.0,82.0,120.0,33.128,153.128
+Carbon rally,47.08,90.0,94.16,36.36,130.51999999999998
+Combined stress,60.0,90.0,120.0,36.36,156.36

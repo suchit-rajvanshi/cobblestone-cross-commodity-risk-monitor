@@ -1,0 +1,76 @@
+You are supporting a European power trading desk.
+
+Use only the metrics provided below. Do not invent data. Write a concise daily brief in first-person analyst language: clear, modest, and decision-useful.
+
+Required structure:
+1. One-line risk call
+2. Gas tightness
+3. Carbon signal
+4. Power curve implication
+5. What I would watch tomorrow
+
+Metrics JSON:
+[
+  {
+    "metric": "EU storage fill",
+    "latest_value": "38.2%",
+    "signal": "Tight",
+    "market_link": "Gas",
+    "why_it_matters": "Physical cushion is thin for late May; lower buffer makes LNG/pipe disruption price faster into TTF."
+  },
+  {
+    "metric": "Storage gap vs seasonal norm",
+    "latest_value": "-13.8 pp",
+    "signal": "Tight",
+    "market_link": "Gas",
+    "why_it_matters": "The gap tells me whether the market is restocking from comfort or from deficit."
+  },
+  {
+    "metric": "Required injection pace to 90%",
+    "latest_value": "0.326 pp/day",
+    "signal": "Watch",
+    "market_link": "Gas",
+    "why_it_matters": "Converts the winter target into a daily hurdle; useful for judging whether injections are catching up."
+  },
+  {
+    "metric": "TTF front-month",
+    "latest_value": "\u20ac47.08/MWh",
+    "signal": "Bullish",
+    "market_link": "Gas/Power",
+    "why_it_matters": "Fuel cost input for CCGT units; a higher TTF directly lifts clean gas generation cost."
+  },
+  {
+    "metric": "EUA price",
+    "latest_value": "\u20ac78.23/t",
+    "signal": "Supportive",
+    "market_link": "Carbon/Power",
+    "why_it_matters": "Carbon cost keeps fossil marginal generation expensive, especially for gas/coal-heavy markets."
+  },
+  {
+    "metric": "Clean gas cost proxy",
+    "latest_value": "\u20ac125.8/MWh",
+    "signal": "Bullish",
+    "market_link": "Power",
+    "why_it_matters": "Translates gas and carbon into the power stack; the main bridge from cross-commodity data to power curve risk."
+  },
+  {
+    "metric": "Winter power premium",
+    "latest_value": ">20% vs 2027 benchmark",
+    "signal": "Bullish winter risk",
+    "market_link": "Power",
+    "why_it_matters": "Backwardation signals market concern around near-winter adequacy rather than a broad long-term repricing."
+  },
+  {
+    "metric": "LNG / flow risk score",
+    "latest_value": "0.76 / 0.65",
+    "signal": "Watch",
+    "market_link": "Gas",
+    "why_it_matters": "Simple composite risk flag; I would replace this with ENTSOG/GIE live flow deltas in production."
+  }
+]
+
+Rules:
+- Maximum 230 words.
+- Use numbers where available.
+- If a signal is uncertain, say so.
+- Do not sound promotional or overconfident.
